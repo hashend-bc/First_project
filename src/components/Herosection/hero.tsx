@@ -32,13 +32,14 @@ const HeroSection: React.FC = () => {
             </button>
           </div>
         </div>
-        <div className="flex md:w-1/2 mb-8 md:mb-0 d:justify-end relative">
+        <div className="absolute top-[272px] right-0 h-full z-0">
           <img src={vectorImg} alt="Frame"/>
         </div>
-        <div className="md:w-1/2 mb-8 md:mb-0 d:justify-end relative">
+        <div className="flex-1 mt-12 lg:mt-0 flex justify-center">
           <img src={heroImg} alt="Person working" className="md:w-200px"/>
         </div>
         
+
 
 
       </div>

@@ -1,6 +1,6 @@
 import React from "react";
 
-const Navbar: React.FC = () => {
+export const Navbar: React.FC = () => {
   return (
     <nav className="w-full bg-white shadow-sm">
       <div className="container mx-auto flex items-center justify-between py-4 px-6">
@@ -27,5 +27,6 @@ const Navbar: React.FC = () => {
     </nav>
   );
 };
+export default Navbar;
 
 
